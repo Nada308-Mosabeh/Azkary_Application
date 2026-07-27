@@ -1,5 +1,4 @@
 package com.example.azkary;
-
 import android.content.Context;
 import android.content.Intent;
 import android.view.LayoutInflater;

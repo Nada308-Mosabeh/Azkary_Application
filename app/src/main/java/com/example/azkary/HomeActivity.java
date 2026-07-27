@@ -6,7 +6,10 @@ import android.widget.Button;
 
 public class HomeActivity extends BaseActivity {
 
-    Button btnMorning, btnEvening, btnSleep, btnSebha, btnFav, btnSettings;
+    Button btnMorning, btnEvening, btnSleep,
+            btnSebha, btnFav,
+            btnMyAzkar,
+            btnSettings;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -19,6 +22,7 @@ public class HomeActivity extends BaseActivity {
         btnSleep = findViewById(R.id.btnSleep);
         btnSebha = findViewById(R.id.btnSebha);
         btnFav = findViewById(R.id.btnFav);
+        btnMyAzkar = findViewById(R.id.btnMyAzkar);
         btnSettings = findViewById(R.id.btnSettings);
         btnMorning.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -58,6 +62,17 @@ public class HomeActivity extends BaseActivity {
                 Intent intent = new Intent(HomeActivity.this,FavoritesActivity.class);
                 startActivity(intent);
             }
+        });
+        btnMyAzkar.setOnClickListener(v -> {
+
+            Intent intent =
+                    new Intent(
+                            HomeActivity.this,
+                            MyAzkarActivity.class
+                    );
+
+            startActivity(intent);
+
         });
         btnSettings.setOnClickListener(v -> {
             Intent intent = new Intent(HomeActivity.this, SettingsActivity.class);

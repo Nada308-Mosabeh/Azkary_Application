@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42725848777",
+    "project_id": "azkary-8a9cb",
+    "storage_bucket": "azkary-8a9cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42725848777:android:3e2ff0997971799367bf18",
+        "android_client_info": {
+          "package_name": "com.example.azkary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE7HBaq8nUsoL5osFHqzUAuSer38gTKnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

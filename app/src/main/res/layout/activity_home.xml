@@ -74,7 +74,12 @@
             android:drawableEnd="@drawable/ic_star"
             android:drawablePadding="8dp"
             android:layout_marginBottom="10dp"/>
-
+        <Button
+            android:id="@+id/btnMyAzkar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="أذكاري الخاصة"
+            android:layout_marginBottom="10dp"/>
         <Button
             android:id="@+id/btnSettings"
             android:layout_width="match_parent"
